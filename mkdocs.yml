@@ -1,0 +1,6 @@
+site_name: NN Playground Docs
+nav:
+  - Home: index.md
+  - Design: design.md
+theme:
+  name: material
